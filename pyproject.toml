@@ -1,0 +1,26 @@
+[project]
+name = "prony"
+version = "0.1.0"
+description = "Add your description here"
+readme = "readme.md"
+authors = [
+    { name = "Tanmay Bhonsale"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.30.1",
+    "matplotlib>=3.10.5",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "pip>=25.2",
+    "pyqt5>=5.15.11",
+    "scipy>=1.16.1",
+    "tqdm>=4.67.1",
+]
+
+[project.scripts]
+prony = "prony:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
