@@ -12,12 +12,30 @@ The damped-sinusoid a.k.a all-pole representation is particularly useful to desc
 
 The Prony algorithms implemented in this package can, given a recorded discrete impulse response, estimate the coefficients, frequencies, and damping factors of its constituents. 
 
-## Installation
+## Installation and Developing
 
-Using uv:
+Please use [uv](https://docs.astral.sh/uv/) for the love of God.
+
+1. Clone the repo
 
 ```bash
-uv pip install git+https://github.com/enceladus2000/prony
+git clone https://github.com/enceladus2000/prony --branch main
+```
+
+2. Initialize a virtual environment. 
+
+```bash
+cd prony
+uv venv
+source .venv/bin/activate
+```
+
+3. Run uv sync 
+
+```bash
+uv sync
 ```
 
 See [this notebook](experiments/basic.ipynb) for an example.
+
+
