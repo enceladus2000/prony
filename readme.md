@@ -12,6 +12,8 @@ The damped-sinusoid a.k.a all-pole representation is particularly useful to desc
 
 The Prony algorithms implemented in this package can, given a recorded discrete impulse response, estimate the coefficients, frequencies, and damping factors of its constituents. 
 
+For a mathematical description, scroll [down](readme.md#algorithm-details)
+
 ## Installation and Developing
 
 Please use [uv](https://docs.astral.sh/uv/) for the love of God.
@@ -38,4 +40,12 @@ uv sync
 
 See [this notebook](experiments/basic.ipynb) for an example.
 
+## Algorithm Details
 
+The signal model is as follows:
+
+$$
+s[n] = \sum_{k=1}^K a_i 2^{-n/d_i} \cos(2\pi n / T_i + \phi_i)
+$$
+
+where $a_i$, $T_i$ is the time period and $\phi_i$ is the phase offset of the component. $d_i$ is the *decay factor* - in this formulation, it is the number of samples it takes for the component to decay (in amplitude) to half the original.
